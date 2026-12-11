@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Летописец — расшифровка записей со спикерами на вашей видеокарте</title>
+<meta name="description" content="Летописец — локальное приложение для Windows 11: расшифровка записей, встреч, лекций и YouTube со спикерами на вашей видеокарте NVIDIA. Без облака и телеметрии.">
+<meta name="color-scheme" content="light dark">
+<link rel="preload" href="assets/fonts/literata-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Перейти к содержимому</a>
+<header class="top">
+  <span class="mark" aria-hidden="true">Л</span>
+  <span class="name" data-i18n="name">Летописец</span>
+  <button class="lang" type="button" id="lang" aria-label="Switch to English">EN</button>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <h1 id="h1" data-i18n="h1">Запись становится текстом, пока вы слушаете</h1>
+    <p class="lead" data-i18n="lead">Летописец расшифровывает записи, встречи, лекции и видео с YouTube, разделяя речь по спикерам. Всё считается на вашей видеокарте: звук и текст не покидают компьютер.</p>
+
+    <figure class="sheet" aria-labelledby="sheet-cap">
+      <div class="scroll" id="scroll" aria-hidden="true"></div>
+      <figcaption id="sheet-cap" data-i18n="cap">Так выглядит живой текст во время записи: сначала черновик слова, затем окончательный текст и спикер. Пример условный.</figcaption>
+    </figure>
+
+    <p class="status"><span class="dot" aria-hidden="true"></span><span data-i18n="status">Публичной сборки пока нет — скоро. Приложение работает и проходит приёмку; ждём размещения моделей распознавания.</span></p>
+  </section>
+
+  <section class="ledger" aria-labelledby="what">
+    <h2 id="what" data-i18n="what">Что умеет</h2>
+    <dl>
+      <dt data-i18n="f1t">Расшифровка</dt>
+      <dd data-i18n="f1">Русская и английская речь: GigaAM-v4 и выравнивание слов wav2vec2. 37-минутная лекция готова за 17–27 секунд на RTX 5080.</dd>
+      <dt data-i18n="f2t">Спикеры</dt>
+      <dd data-i18n="f2">До восьми спикеров; можно подсказать, сколько их было.</dd>
+      <dt data-i18n="f3t">Библиотека</dt>
+      <dd data-i18n="f3">Поиск по всем расшифровкам с учётом русской морфологии, теги, плеер, синхронный с текстом: текущее слово подсвечено, щелчок по слову перематывает.</dd>
+      <dt data-i18n="f4t">Правка</dt>
+      <dd data-i18n="f4">Слова, реплики и спикеры правятся прямо в тексте, с отменой и историей. Таймкоды исправленных слов пересчитываются в фоне.</dd>
+      <dt data-i18n="f5t">Запись экрана</dt>
+      <dd data-i18n="f5">Монитор, окно или область, системный звук и микрофон. Текст со спикерами появляется во время записи (p90 ≈ 1,4 с), а через ≈ 20 секунд после «Стоп» его заменяет точная расшифровка.</dd>
+      <dt data-i18n="f6t">YouTube</dt>
+      <dd data-i18n="f6">Ссылки и плейлисты: предпросмотр, выбор видео, очередь загрузки, прокси.</dd>
+      <dt data-i18n="f7t">Экспорт</dt>
+      <dd data-i18n="f7">Markdown, TXT, SRT, VTT и JSON со временем каждого слова.</dd>
+    </dl>
+  </section>
+
+  <section class="ledger" aria-labelledby="priv">
+    <h2 id="priv" data-i18n="priv">Только на вашем компьютере</h2>
+    <p data-i18n="p1">Нет облачного распознавания и телеметрии. Сеть нужна только для YouTube, обновлений и первой загрузки моделей; каждый файл проверяется по SHA-256. Ключи, токены и пароли, произнесённые вслух, скрываются в тексте до записи на диск.</p>
+  </section>
+
+  <section class="ledger" aria-labelledby="req">
+    <h2 id="req" data-i18n="req">Что нужно</h2>
+    <p data-i18n="r1">Windows 11 и видеокарта NVIDIA с CUDA 13 (драйвер 610 или новее). При первом запуске приложение скачает модели и среду CUDA, около 4 ГБ, с докачкой после обрыва.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p data-i18n="foot">Сборки и файл обновлений будут публиковаться в разделе Releases этого репозитория.</p>
+  <p><a href="https://github.com/pritornyi/letopisec-releases/releases" data-i18n="rel">Releases на GitHub</a></p>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
