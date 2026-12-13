@@ -34,8 +34,8 @@
 | Система | Файл | Требования |
 |---|---|---|
 | **Windows** | `Letopisec_…_x64-setup.exe` | Windows 11. Быстрее всего с видеокартой NVIDIA; без неё работает на процессоре. |
-| **macOS** | `Letopisec_…_aarch64.dmg` | Mac на Apple silicon, macOS 14.6 или новее. |
-| **Linux** | `…_amd64.deb` или `…_amd64.AppImage` | 64-разрядный настольный Linux, X11 или Wayland. |
+| **macOS** | `Letopisec_…_aarch64.dmg` | Mac на Apple silicon, macOS 14.6 или новее. Работает на процессоре. |
+| **Linux** | `…_amd64.deb` или `…_amd64.AppImage` | 64-разрядный настольный Linux, X11 или Wayland (сборка для Ubuntu 24.04 и новее). Работает на процессоре. |
 
 При первом запуске Летописец один раз скачает компоненты для распознавания речи — около 4 ГБ. Дальше для расшифровки интернет не нужен.
 
@@ -92,8 +92,8 @@ Open the [releases page](https://github.com/pritornyi/letopisec-releases/release
 | System | File | Requirements |
 |---|---|---|
 | **Windows** | `Letopisec_…_x64-setup.exe` | Windows 11. Fastest with an NVIDIA graphics card; without one it runs on the processor. |
-| **macOS** | `Letopisec_…_aarch64.dmg` | A Mac with Apple silicon, macOS 14.6 or later. |
-| **Linux** | `…_amd64.deb` or `…_amd64.AppImage` | 64-bit desktop Linux, X11 or Wayland. |
+| **macOS** | `Letopisec_…_aarch64.dmg` | A Mac with Apple silicon, macOS 14.6 or later. Runs on the processor. |
+| **Linux** | `…_amd64.deb` or `…_amd64.AppImage` | 64-bit desktop Linux, X11 or Wayland (built for Ubuntu 24.04 and later). Runs on the processor. |
 
 On first run Letopisec downloads its speech recognition components once — about 4 GB. After that, transcription needs no internet.
 
